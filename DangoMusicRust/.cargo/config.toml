@@ -1,0 +1,9 @@
+[build]
+target-dir = "X:/DangoMusicRust/target"
+
+[env]
+TMP = { value = "X:/tmp", force = true }
+TEMP = { value = "X:/tmp", force = true }
+
+[target.x86_64-pc-windows-gnu]
+linker = "D:/dango-rustup/toolchains/stable-x86_64-pc-windows-gnu/lib/rustlib/x86_64-pc-windows-gnu/bin/rust-lld.exe"
